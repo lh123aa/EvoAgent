@@ -96,7 +96,7 @@ EvoAgent/
 | **迭代方式** | DSPy+GEPA自动优化（需额外工具） | **自主迭代SOP**（无需额外依赖） |
 | **部署难度** | 需要独立部署服务 | **复制配置即可使用** |
 | **学习成本** | 需要理解DSPy/GEPA | **文档清晰，即学即用** |
-| **开源协议** | MIT | MIT |
+| **开源协议** | MIT | PolyForm Noncommercial 1.0.0 |
 
 **一句话总结**：Hermes让Agent学会用工具，EvoAgent让Agent升级操作系统。
 
@@ -178,7 +178,7 @@ EvoAgent/
 
 ### 📄 许可证
 
-MIT License - 自由使用、修改、商用。
+PolyForm Noncommercial License 1.0.0 - 可免费用于非商业用途；任何商业用途需另行取得作者书面授权。
 
 ---
 
@@ -270,7 +270,7 @@ See [PAID.md](./PAID.md) for details.
 | **Iteration Method** | DSPy+GEPA auto-optimization (extra tools needed) | **Autonomous iteration SOP** (no extra dependencies) |
 | **Deployment** | Requires separate service deployment | **Copy config and use** |
 | **Learning Curve** | Need to understand DSPy/GEPA | **Clear docs, learn and use** |
-| **License** | MIT | MIT |
+| **License** | MIT | PolyForm Noncommercial 1.0.0 |
 
 **In one sentence**: Hermes teaches agents to use tools, EvoAgent enables agents to upgrade their operating system.
 
@@ -352,7 +352,7 @@ Issues and Pull Requests are welcome!
 
 ### 📄 License
 
-MIT License - Free to use, modify, and distribute.
+PolyForm Noncommercial License 1.0.0 - Free for non-commercial use; commercial use requires a separate written license from the author.
 
 ---
 
